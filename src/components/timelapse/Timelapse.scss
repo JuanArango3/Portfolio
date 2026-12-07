@@ -34,6 +34,10 @@ div.timelapse {
     }
   }
 
+  p + ul {
+    margin-top: 0;
+  }
+
 
 
   &:before {

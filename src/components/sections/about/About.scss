@@ -26,3 +26,31 @@ div.skills {
     margin: 0.5rem 0 0 0;
   }
 }
+
+div.tools {
+  h3 {
+    margin: 1rem 0 0.5rem 0;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    padding: 0.25rem 0.75rem;
+    border: 1px solid $principalColor;
+    border-radius: 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+div.about-text {
+  @include tablet {
+    order: -1;
+  }
+}

@@ -1,37 +1,50 @@
 ---
 import "./About.scss"
 import { Image } from 'astro:assets';
-import profile from "./profile.jpg"
+import profile2 from "./profile2.jpg"
 import Section from "../section/Section.astro";
 import Title from "../../title/Title.astro";
 import Row from "../../Row/Row.astro";
 import ProgressBar from "./progress-bar/ProgressBar.astro";
+
+const tools = ["Git", "React Native", "Liquibase", "GitHub Actions", "AWS", "Linux", "Claude Code", "Copilot", "Kiro"];
 ---
 <Section shadow={true} id="about">
     <Row gap="5rem">
         <Row>
-            <div class="profile"><Image src={profile} alt="Profile" /></div>
+            <div class="profile"><Image src={profile2} alt="Profile" /></div>
             <div class="info">
-                <p><b>Nombre: </b>Juan Arango</p>
-                <p><b>Perfil: </b>Desarrollador backend</p>
+                <p><b>Nombre: </b>Juan Manuel Arango Estrada</p>
+                <p><b>Perfil: </b>Ingeniero Informático | Desarrollador Full-Stack</p>
+                <p><b>Ubicación: </b>Medellín, Colombia</p>
                 <p><b>Email: </b><a href="mailto:jm.arango03@gmail.com">jm.arango03@gmail.com</a></p>
+                <p><b>LinkedIn: </b><a href="https://www.linkedin.com/in/jm-arango" target="_blank" rel="noopener noreferrer">jm-arango</a></p>
 
                 <div class="skills">
                     <h3>Skills</h3>
                     <ProgressBar title="Java" percentage={100} />
                     <ProgressBar title="Spring Boot" percentage={95} />
                     <ProgressBar title="Docker" percentage={95} />
-                    <ProgressBar title="JavaScript" percentage={90} />
-                    <ProgressBar title="React.js" percentage={80} />
+                    <ProgressBar title="SQL / PostgreSQL" percentage={90} />
+                    <ProgressBar title="JavaScript / TypeScript" percentage={90} />
+                    <ProgressBar title="Redis" percentage={85} />
+                    <ProgressBar title="React.js / Next.js" percentage={85} />
                     <ProgressBar title="PHP" percentage={80} />
-                    <ProgressBar title="Laravel" percentage={75} />
+                </div>
+
+                <div class="tools">
+                    <h3>Herramientas</h3>
+                    <ul>
+                        {tools.map((tool) => <li>{tool}</li>)}
+                    </ul>
                 </div>
             </div>
         </Row>
-        <div>
+        <div class="about-text">
             <Title align="left">Sobre mí</Title>
-            <p>Soy <strong>Juan Manuel Arango Estrada</strong>, un desarrollador backend apasionado por crear soluciones eficientes y escalables. Actualmente, estoy cursando Ingeniería Informática en Unilasallista, con finalización prevista en 2025. Tengo experiencia en el desarrollo de aplicaciones utilizando tecnologías como <strong>Java, PHP, JavaScript, Spring Boot, Laravel</strong> y más.</p>
-            <p>Me especializo en el diseño de arquitecturas backend sólidas, con un enfoque en la optimización de rendimiento mediante caché y despliegue en entornos <strong>Docker</strong>. Mi capacidad para integrar <strong>CI/CD</strong>, autenticación segura y la implementación de REST APIs me permite ofrecer soluciones que combinan eficiencia y seguridad. Además, me interesa explorar el uso de técnicas como <strong>web scraping</strong> e ingeniería inversa para aprovechar datos en proyectos complejos.</p>
+            <p>Soy <strong>Juan Manuel Arango Estrada</strong>, Ingeniero Informático egresado de Unilasallista (2026) y desarrollador full-stack apasionado por crear soluciones eficientes, seguras y escalables. Actualmente trabajo como <strong>Analista de Desarrollo en Novahold Enterprises</strong>, donde doy soporte y evoluciono un software bancario, mejoro su seguridad y lidero optimizaciones de despliegue con <strong>Docker</strong>, servidores <strong>Linux</strong> y servicios en <strong>AWS</strong>.</p>
+            <p>En el backend trabajo principalmente con <strong>Java, Spring Boot, PostgreSQL y Redis</strong>: diseño de APIs REST, autenticación con JWT y Spring Security, sistemas de roles y permisos, integración de pagos (Stripe y PayPal) y optimización de rendimiento mediante caché y consultas eficientes. En el frontend desarrollo con <strong>Next.js, React y TypeScript</strong>, construyendo tiendas, flujos de checkout y paneles de administración.</p>
+            <p>Me apoyo en prácticas de <strong>CI/CD</strong> con GitHub Actions y Docker, migraciones de base de datos con Liquibase y herramientas de IA como Claude Code, Copilot y Kiro para acelerar el desarrollo. Además, tengo nivel de <strong>inglés B2</strong>.</p>
         </div>
     </Row>
 
