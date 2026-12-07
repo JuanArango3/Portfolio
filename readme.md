@@ -19,3 +19,11 @@ El sitio está hosteado en: [https://jmarango.lat/](https://jmarango.lat/)
     - `layouts/`: Plantillas de diseño.
     - `pages/`: Páginas del sitio.
     - `styles/`: Archivos de estilos globales y específicos.
+## Docker
+
+```bash
+docker build -t portfolio .
+docker run -p 8080:8080 portfolio
+```
+
+Compila el sitio con Astro y lo sirve como estático con el `httpd` de BusyBox (imagen final de ~3 MB) en el puerto 8080.
